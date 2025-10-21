@@ -1,0 +1,4 @@
+faktor=float(input("Geben Sie den Faktor ein "))
+anzahl_elemente=int(input("Geben Sie die Anzahl der Listenelemente ein "))
+list=[faktor*float(input(f"Geben Sie das {i}. Element ein " )) for i in range(1,anzahl_elemente+1)]
+print(list)

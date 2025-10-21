@@ -1,0 +1,6 @@
+# a)
+anzahl=int(input("Anzahl?: "))
+zeichen=str(input("Zeichen?: "))
+list=[]
+list=[zeichen*i for i in range(1,anzahl+1)]
+print(list)

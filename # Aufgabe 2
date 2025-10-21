@@ -1,0 +1,9 @@
+k=int(input("Geben Sie eine Wortanzahl ein "))
+wörter=[]
+anzahl=0
+for i in range(k):
+    eintrag=input(f"Geben Sie den Eintrag {i+1} ein ")
+    anzahl+=len(eintrag)
+    wörter.append(eintrag)
+print(f"Ihre Eingabe: {wörter}")
+print(f"{anzahl} Zeichen haben Sie eingegeben")
